@@ -43,7 +43,7 @@ Change to the repository directory on your computer (if you are not already ther
 cd code-experiment-website
 ```
 Now create a branch using the `git checkout` command:
-> Please make sure to the branch-name is the issue#number
+> Please make sure the branch-name is the issue#number
 ```
 git checkout -b <add-your-new-branch-name>
 ```
