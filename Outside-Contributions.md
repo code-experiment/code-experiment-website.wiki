@@ -1,8 +1,14 @@
-# Outside Contributions
+# Git Workflow For Outside Contributions
 
-> Thank you for wanting to help make this site better!  Please follow these guidelines.
+> Thank you for wanting to help, please follow these guidelines.  We only accept pull requests for current issues, as you will see in the documentation below you will need the issue# during your pull request.  Our slack channel is open to all, [Please join our slack channel](https://join.slack.com/t/code-experiment/shared_invite/zt-founos13-TUgJVFsUW04zQEsDh2fIlA).
 
 If you don't have git on your machine, [install it]( https://help.github.com/articles/set-up-git/).
+
+## First Steps
+
+Please make note of the current issue# you want to work on, you will need this later.
+
+Leave a comment with a brief summary of what you plan to do to fix the issue.
 
 
 ## Fork this repository
@@ -37,6 +43,7 @@ Change to the repository directory on your computer (if you are not already ther
 cd code-experiment-website
 ```
 Now create a branch using the `git checkout` command:
+> Please make sure to the branch-name is the issue#number
 ```
 git checkout -b <add-your-new-branch-name>
 ```
@@ -44,22 +51,28 @@ git checkout -b <add-your-new-branch-name>
 > For example:
 ```
 git checkout -b issue#10
-OR
-git checkout -b navbar-styles
 ```
 
 
 ## Make necessary changes and commit those changes
 
-Now open the code into your favorite editor and start making any changes you feel are needed.
+Now open the code into your favorite editor and start making any changes you feel are needed to fix the issue.
 
 You will want to add and commit your changes when finished.
+> Please make sure to add one of the following words along with the issue# in your commit msg.  `fix, fixes, fixed, resolve, resolves, resolved`.
 ```
 git add .
-git commit -m "<Your Commit Message>"
+git commit -m "<Your Commit Message> <keyword> <issue#>"
 ```
-replacing `<your-name>` with your actual commit message.
+replacing `<Your Commit Message>` with your actual commit message.
 
+replacing `<keyword>` with one of the following keywords `fix, fixes, fixed, resolve, resolves, resolved`.
+
+replacing `<issue#>` with your issue number `#112, #29, #10, etc`.
+
+> Example: git commit -m "I modified the variable and it fixes issue #112"
+
+This should link your pull request to the issue.  [learn more](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
 
 ## Push changes to GitHub
 
@@ -73,6 +86,14 @@ replacing `<add-your-branch-name>` with the name of the branch you created earli
 ## Submit your changes for review
 
 If you go to your repository on GitHub, you'll see a  `Compare & pull request` button. Click on that button.
+
+Change the title and description of this pull request to have your [issue#number] along with one of the keywords from before.
+
+> Example: [issue#112] I modified the variable and it fixes issue #112
+
+Don't forget to have this in the title and description, along with any other comments.
+
+This should link your pull request to the issue.  [learn more](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
 
 Now submit the pull request.
 
