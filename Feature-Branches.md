@@ -73,8 +73,16 @@ $ git push origin issue#5
 - While on the Open a pull request page, change the title.
   - Add your branch name in brackets to the title.
   > Example Title: [COD-10] Converted ternary to if/else.
-  - Add any extra comments in the description field.
-  > Example Description: I converted ternary to a traditional if/else to make it easier to understand
+  - Edit the existing description
+  > Example Description:
+  ```
+  Fixes issue#36
+
+  Changes proposed in this pull request:
+  - removed styles from timer. Fixes issue #36.
+  - added countdown timer, so the alarm doesn't scare Chris Nickel
+  - turned off autocomplete for inputs
+  ```
 - Click create pull request.
 - Go back to the Glo board and assign that pull request to your card.
 - Please let the team know you have created the pull request.
