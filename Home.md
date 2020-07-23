@@ -12,3 +12,5 @@ We appreciate you taking the time to read through our documentation.  Thank you 
 - [GitKraken](https://www.gitkraken.com/invite/rgG3TzPU)
 - [Slack](https://join.slack.com/t/code-experiment/shared_invite/zt-founos13-TUgJVFsUW04zQEsDh2fIlA)
 - [Zoom](https://zoom.us/signup)
+
+Great article on how to contribute to open source [learn more](https://opensource.guide/how-to-contribute/).
