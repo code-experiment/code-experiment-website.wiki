@@ -23,5 +23,6 @@
   - Commit the new changes `git add .` `git commit -m "initial commit`
   - Push up to Heroku `git push heroku master`
 
-# TODO: Add Tests to the deployment process
-# TODO: Possibly make a script to do the current deployment
+> TODO: Add Tests to the deployment process
+
+> TODO: Possibly make a script to do the current deployment
