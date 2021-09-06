@@ -91,7 +91,7 @@ Change the title and description of this pull request to have your [issue#number
 
 > Example: [issue#112] I modified the variable and it fixes #112
 
-Don't forget to have this in the title and description, along with any other comments.  Be mindful when you use the `#` you should get a popup that lists the various issue numbers, if you don't you might be typing something wrong.  We need the `fixes #112` in order to close the issue automatically after the pull request is merged.
+Don't forget to have this in the title and description, along with any other comments.  Be mindful when you use the `#` you should get a popup that lists the various issue numbers, if you didn't get the popup you might be typing something wrong.  We need the `fixes #112` in order to close the issue automatically after the pull request is merged.
 
 This should link your pull request to the issue.  [learn more](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
 
