@@ -53,26 +53,27 @@ git checkout -b <add-your-new-branch-name>
 git checkout -b issue#10
 ```
 
+## Setup
+
+This repo has two different apps.  We have a react client and a Nodejs mail service.  We are also using `Eslint`, `prettier`, and `husky` for making sure our code is clean.  Please follow these steps to get the project up and going and making sure your pull requests can go as smoothly as possible.
+
+### Code Formatting, Eslint, and Husky Setup
+
+Please run the following command in the root of the project `npm install`.  This will install all the necessary packages to make sure your code is formatted correctly, you get the correct error messages while coding, and your commits are created correctly.  I would highly recommend turnin on `format on save` in `vscode`.  You can turn on `format on save` by going to your settings and searching for `format on save` and marking the checkbox.
+
+You can verify this is working by going to any `js` file.  Remove a `;` from the end of a line and save the file, this should automatically add the `;` back.
+
+### Client Setup
+
+Please run the following command in the `client` folder `npm install`.  After the packages are installed you can turn the server on with `npm start`, and then go to http://localhost:3000.
+
+### Nodemailer Setup
+
+Please run the following command in the `mail-server` folder `npm install`.  After the packages are installed you can turn the server on with `npm start`, and then go to http://localhost:4444.
 
 ## Make necessary changes and commit those changes
 
 Now open the code into your favorite editor and start making any changes you feel are needed to fix the issue.
-
-You will want to add and commit your changes when finished.
-> Please make sure to add one of the following words along with the issue# in your commit msg.  `fix, fixes, fixed, resolve, resolves, resolved`.
-```
-git add .
-git commit -m "<Your Commit Message> <keyword> <issue#>"
-```
-replacing `<Your Commit Message>` with your actual commit message.
-
-replacing `<keyword>` with one of the following keywords `fix, fixes, fixed, resolve, resolves, resolved`.
-
-replacing `<issue#>` with your issue number `#112, #29, #10, etc`.
-
-> Example: git commit -m "I modified the variable and it fixes issue #112"
-
-This should link your pull request to the issue.  [learn more](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
 
 ## Push changes to GitHub
 
@@ -87,9 +88,13 @@ replacing `<add-your-branch-name>` with the name of the branch you created earli
 
 If you go to your repository on GitHub, you'll see a  `Compare & pull request` button. Click on that button.
 
-Change the title and description of this pull request to have your [issue#number] along with one of the keywords from before.
+Change the title and description of this pull request to have a short description of the fix along with one of the keywords from before.
 
-> Example: [issue#112] I modified the variable and it fixes #112
+> Example Title: Update bug by modifying useEffect in contactForm. fixes #112
+
+> Example Description:  I noticed that the `useEffect` was being called over and over again.  I updated the `useEffect` dependency list which will fix #112
+
+Basically, the title should be short and to the point, and in the description you can add all the minor details to help us understand what you did to fix the issue.
 
 Don't forget to have this in the title and description, along with any other comments.  Be mindful when you use the `#` you should get a popup that lists the various issue numbers, if you didn't get the popup you might be typing something wrong.  We need the `fixes #112` in order to close the issue automatically after the pull request is merged.
 
